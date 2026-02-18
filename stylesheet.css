@@ -1,0 +1,59 @@
+/* 1. This aligns the Logo and the Nav Menu horizontally */
+
+.header {
+    display: flex;             /* Turns the header into a flex container */
+    justify-content: space-between; /* Pushes logo to the left, nav to the right */
+    align-items: center;       /* Vertically centers them so one isn't higher than the other */
+    padding: 10px 20px;        /* Optional: adds some breathing room */
+    flex-wrap: wrap;
+}
+
+/* 2. This aligns the individual list items (Home, About, etc.) horizontally */
+nav ul {
+    display: flex;             /* Makes the list horizontal */
+    list-style: none;          /* Removes the bullet points */
+    margin: 0;
+    padding: 0;
+    gap: 20px;                 /* Adds space between each link */
+    flex-wrap: wrap;
+    
+}
+
+/* 3. This puts the Login button on the same line as the links */
+nav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;                 /* Adds space between the list and the button */
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* This targets the anchor tags inside your list items */
+nav ul li a {
+    text-decoration: none; /* Removes the underline */
+    color: black;          /* Base color */
+    transition: 0.3s;      /* Smooths the change so it doesn't "snap" */
+}
+
+nav ul li a:hover {
+    color: #ff5733;        /* Changes text color on hover */
+    text-underline-offset: 5px;
+    text-decoration: wavy;
+}
+
+button{
+    border-radius: 50px;
+    border-color: #ff5733;
+    background-color: bisque;
+    text-align: center;
+}
+
+.button:hover{
+    color: coral;
+    cursor: pointer;
+}
