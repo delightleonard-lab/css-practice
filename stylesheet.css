@@ -57,3 +57,33 @@ button{
     color: coral;
     cursor: pointer;
 }
+
+.cards {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 300px;
+    max-width: 400px;
+    background-color: peru;
+    border-radius: 10%;
+    padding: 20px;
+    justify-content: center;
+}
+
+.cards {
+    /* Your existing styles (border, padding, etc.) */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Makes the movement smooth */
+    cursor: pointer;
+}
+
+.cards:hover {
+    /* Moves the card up by 10 pixels */
+    transform: translateY(-10px); 
+    
+    /* Adds a soft shadow to make it look like it's floating */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); 
+}
